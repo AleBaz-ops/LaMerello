@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lámparas, floreros, vasos y objetos decorativos con aire retro. Encontrá piezas únicas en La Merello."
+    />
+    <meta name="theme-color" content="#f6c945" />
+    <title>La Merello — Objetos con luz y carácter</title>
+    <link rel="icon" type="image/png" href="assets/identidad/favicon-bauhaus.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="components/whatsapp-button.js" defer></script>
+    <script src="catalogo.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Objetos únicos, elegidos para darle carácter a tus espacios</span>
+      <span class="announcement-detail">Envíos a todo el país · Retiro en Mercado de Pulgas, local 126</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="La Merello, inicio">
+        <img src="assets/identidad/logo-encabezado-bauhaus.png" alt="La Merello — Lámparas únicas · Luz con carácter" />
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#productos">Tienda</a>
+        <a href="#historia">Nuestra historia</a>
+        <a href="#visitanos">Encontranos</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-box" for="busqueda">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="busqueda" type="search" placeholder="Buscar objetos" autocomplete="off" />
+        </label>
+        <button class="bag-button" type="button" aria-label="Abrir mi lista de consultas" data-open-bag>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 8h14l1.2 12H3.8L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+          <span>Mi lista</span>
+          <b class="bag-count" data-bag-count>0</b>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> La casa también cuenta historias</span>
+          <h1 id="hero-title">Luz con<br /><em>carácter.</em></h1>
+          <p>Objetos con pasado, color y personalidad. Piezas elegidas para encontrar su próximo lugar.</p>
+          <a class="button button-primary-light" href="#productos">Descubrir la colección <span aria-hidden="true">↗</span></a>
+          <div class="hero-note">
+            <span class="hero-note-mark">✳</span>
+            <span>Encontrá esa pieza<br />que no sabías que buscabas.</span>
+          </div>
+        </div>
+        <div class="hero-photo" role="img" aria-label="Lámparas y objetos retro en el local de La Merello"></div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span>LA MERELLO</span>
+          <small>LUZ CON CARÁCTER</small>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Información de compra">
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">✦</span>
+          <span><b>Piezas con personalidad</b><small>Curadas una por una</small></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">⌖</span>
+          <span><b>Retiro en el local</b><small>Mercado de Pulgas · Local 126</small></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">↗</span>
+          <span><b>Envíos a todo el país</b><small>Coordinamos por WhatsApp</small></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">♡</span>
+          <span><b>¿Tenés una duda?</b><small>Te ayudamos a elegir</small></span>
+        </div>
+      </section>
+
+      <section class="shop-section" id="productos">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow eyebrow-dark">Hallazgos para todos los días</span>
+            <h2>Objetos que <em>encienden</em> espacios.</h2>
+          </div>
+          <p>Una selección de lámparas, vidrio y detalles únicos. ¿Te gusta algo? Consultanos precio, medidas y disponibilidad.</p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="category-filters" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="filter-chip is-active" data-category="Todos">Todo <span data-total-count>17</span></button>
+            <button type="button" class="filter-chip" data-category="Iluminación">Iluminación</button>
+            <button type="button" class="filter-chip" data-category="Floreros y vasos">Floreros y vasos</button>
+            <button type="button" class="filter-chip" data-category="Decoración y macetas">Decoración y macetas</button>
+          </div>
+          <label class="sort-control">
+            <span>Ordenar:</span>
+            <select id="orden">
+              <option value="destacados">Destacados</option>
+              <option value="nombre">Nombre A–Z</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="results-line" aria-live="polite">
+          <span data-results-count>17 objetos</span>
+          <span class="results-note">Precios y stock a confirmar</span>
+        </div>
+        <div class="product-grid" data-product-grid></div>
+        <div class="empty-state" data-empty-state hidden>
+          <span aria-hidden="true">⌕</span>
+          <h3>No encontramos ese objeto</h3>
+          <p>Probá con otra búsqueda o elegí una categoría diferente.</p>
+          <button type="button" class="text-button" data-clear-search>Ver todo el catálogo</button>
+        </div>
+        <p class="catalogue-disclaimer">Las imágenes muestran las piezas disponibles en el catálogo inicial. Consultá antes de comprar para confirmar estado, medidas, precio y modalidad de venta.</p>
+      </section>
+
+      <section class="story-section" id="historia">
+        <div class="story-photo" role="img" aria-label="Lámparas vintage y objetos de diseño en La Merello"></div>
+        <div class="story-copy">
+          <span class="eyebrow">Un objeto puede cambiarlo todo</span>
+          <h2>Elegir distinto.<br /><em>Sentirlo propio.</em></h2>
+          <p>En La Merello nos gustan los objetos que le dan personalidad a un espacio: una lámpara amarilla que alegra un rincón, unos vasos de color para la mesa o un cartel que hace sonreír.</p>
+          <p>Reunimos lámparas, floreros, vasos y objetos decorativos con aire retro. No hace falta cambiar todo para darle otro aire a un ambiente.</p>
+          <a class="text-link" href="#visitanos">Conocé dónde estamos <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="contact-strip" id="visitanos">
+        <div class="contact-icon" aria-hidden="true">✳</div>
+        <div>
+          <span class="eyebrow eyebrow-dark">¿Te enamoraste de una pieza?</span>
+          <h2>Hablemos de ese objeto.</h2>
+          <p>Escribinos para conocer precio, medidas, estado y opciones de entrega.</p>
+        </div>
+        <la-merello-whatsapp
+          phone="5491144753796"
+          label="Escribinos por WhatsApp"
+          message="Hola La Merello, quiero hacer una consulta."
+        ></la-merello-whatsapp>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="footer-brand" href="#" aria-label="La Merello, inicio">
+          <img src="assets/identidad/logo-encabezado-bauhaus.png" alt="La Merello — Lámparas únicas · Luz con carácter" />
+        </a>
+        <p>Objetos únicos.<br />Luz con carácter.</p>
+        <div class="footer-links">
+          <a href="#productos">Tienda</a>
+          <a href="#historia">Quiénes somos</a>
+          <a href="#visitanos">Contacto</a>
+        </div>
+        <div class="footer-contact">
+          <span>Encontranos</span>
+          <b>Mercado de Pulgas · Local 126</b>
+          <a href="https://www.instagram.com/lamerello126/" target="_blank" rel="noopener noreferrer">@lamerello126 ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> La Merello</span>
+        <span>Hecho para encontrarle lugar a lo extraordinario.</span>
+      </div>
+    </footer>
+
+    <div class="drawer-backdrop" data-close-bag hidden></div>
+    <aside class="bag-drawer" aria-labelledby="bag-title" aria-hidden="true" inert data-bag-drawer>
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow eyebrow-dark">Tu selección</span>
+          <h2 id="bag-title">Mi lista de consultas</h2>
+        </div>
+        <button type="button" class="icon-button" aria-label="Cerrar lista" data-close-bag>×</button>
+      </div>
+      <p class="drawer-intro">Guardá los objetos que te gustan y consultanos por precio y disponibilidad.</p>
+      <div class="bag-items" data-bag-items></div>
+      <div class="bag-empty" data-bag-empty>
+        <span aria-hidden="true">♡</span>
+        <p>Tu lista está vacía por ahora.</p>
+        <button type="button" class="text-button" data-close-bag>Seguir explorando</button>
+      </div>
+      <div class="drawer-footer" data-drawer-footer hidden>
+        <p>La consulta no reserva la pieza. Confirmaremos disponibilidad por WhatsApp.</p>
+        <a class="button button-primary button-full" href="#" target="_blank" rel="noopener noreferrer" data-whatsapp-order>
+          Consultar selección por WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </aside>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+  </body>
+</html>
